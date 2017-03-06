@@ -12,7 +12,6 @@ Naucse should have several different types pages, relating to the content they h
   * Should work well as a printed book in the future.
   * Inspiration for writing style:
     * [Dalhouse Univ. Writing for the Web – Best practices](https://www.dal.ca/webteam/web_style_guide/writing_for_the_web.html)
-    * (not yet recommended, haven't read) [George Orwell – Politics and the English Language](http://www.orwell.ru/library/essays/politics/english/e_polit/)
   * Typography/graphic-desgn inspiration:
     * O'Reilly books
     * Flask documentation
